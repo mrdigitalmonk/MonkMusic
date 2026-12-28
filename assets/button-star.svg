@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="132" viewBox="0 0 720 132" role="img" aria-label="STAR THIS REPO">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#d97706"><animate attributeName="stop-color" values="#d97706;#db2777;#d97706" dur="4s" repeatCount="indefinite"/></stop>
+<stop offset="1" stop-color="#db2777"><animate attributeName="stop-color" values="#db2777;#d97706;#db2777" dur="4s" repeatCount="indefinite"/></stop>
+</linearGradient>
+<filter id="s" x="-20%" y="-40%" width="140%" height="180%"><feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#d97706" flood-opacity="0.55"/></filter>
+</defs>
+<rect x="6" y="6" width="708" height="120" rx="34" fill="url(#g)" filter="url(#s)"/>
+<rect x="6" y="6" width="708" height="120" rx="34" fill="none" stroke="#ffffff" stroke-opacity="0.65" stroke-width="3"/>
+<circle cx="78" cy="66" r="40" fill="#000000" fill-opacity="0.28"/>
+<text x="78" y="84" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="44" fill="#ffffff">★</text>
+<text x="142" y="66" font-family="Arial,Helvetica,sans-serif" font-size="42" font-weight="900" letter-spacing="2" fill="#ffffff">STAR THIS REPO</text>
+<text x="144" y="100" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="700" letter-spacing="3" fill="#ffffff" fill-opacity="0.92">SUPPORT DIGITAL MONK</text>
+</svg>
