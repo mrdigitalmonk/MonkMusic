@@ -44,13 +44,13 @@
 
 <div align="center">
 
-<img src="assets/screenshots/player.png" width="300" alt="Monk Music player" />
-<img src="assets/screenshots/singers.png" width="300" alt="Monk Music choose your singers" />
+<img src="assets/screenshots/1000159301_0_b6t3.jpg" width="300" alt="Monk Music home" />
+<img src="assets/screenshots/1000159302_1_rrfo.jpg" width="300" alt="Monk Music menu" />
 
 </div>
 
-- ▶️ Premium player with Monk Glow style, synced lyrics, queue and 200% volume.
-- 🎤 Choose your favourite singers with real, clear face photos on first open.
+- 🏠 Home — Your Taste, Mix For You, Explore and Charts at a glance.
+- ☰ Menu — quick access to Search, Library, Radio, Equalizer and Settings.
 
 ## 📱 Screens
 
